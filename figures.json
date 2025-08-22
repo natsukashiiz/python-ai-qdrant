@@ -1,0 +1,47 @@
+[
+    {
+        "biography": "Johann Sebastian Bach (1685-1750) was a German Baroque composer and musician, renowned for works such as the Brandenburg Concertos, The Well-Tempered Clavier, and Mass in B minor. His music combined intellectual depth and artistic beauty, influencing later composers like Mozart and Beethoven.",
+        "tags": [
+            "musician",
+            "composer",
+            "baroque",
+            "german"
+        ]
+    },
+    {
+        "biography": "Wolfgang Amadeus Mozart (1756-1791) was an Austrian composer of the Classical era, celebrated for his mastery across symphonies, operas, chamber music, and concertos. His most famous works include The Magic Flute, Don Giovanni, and Symphony No. 41. Mozart's music is admired for its clarity, balance, and expressive power, leaving a lasting influence on Western classical music.",
+        "tags": [
+            "musician",
+            "composer",
+            "classical",
+            "austrian"
+        ]
+    },
+    {
+        "biography": "Albert Einstein (1879-1955) was a German-born theoretical physicist who developed the theory of relativity, one of the two pillars of modern physics. He is best known for the equation E=mc², which revolutionized the understanding of energy and mass. Einstein received the Nobel Prize in Physics in 1921 for his explanation of the photoelectric effect, paving the way for quantum theory.",
+        "tags": [
+            "physicist",
+            "scientist",
+            "relativity",
+            "german"
+        ]
+    },
+    {
+        "biography": "Lionel Messi (1987-) is an Argentine professional footballer widely regarded as one of the greatest players of all time. He has won multiple Ballon d'Or awards, led FC Barcelona to numerous titles, and guided Argentina to victory in the 2022 FIFA World Cup. Messi is celebrated for his dribbling, vision, and goal-scoring ability.",
+        "tags": [
+            "footballer",
+            "athlete",
+            "argentinian",
+            "sports"
+        ]
+    },
+    {
+        "biography": "Cristiano Ronaldo (1985-) is a Portuguese professional footballer known for his incredible goal-scoring record and athleticism. He has won multiple Ballon d'Or awards, UEFA Champions League titles, and led Portugal to victory in the 2016 UEFA European Championship. Ronaldo is celebrated for his speed, precision, and leadership on the field.",
+        "tags": [
+            "footballer",
+            "athlete",
+            "portuguese",
+            "sports"
+        ]
+    }
+]
